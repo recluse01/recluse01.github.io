@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>anchorite - 主页</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --text: #e0e0e0;
+      --accent: #00d4ff;
+      --gray: #888;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+      flex: 1;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 0 3rem;
+    }
+
+    h1 {
+      font-size: 3.2rem;
+      margin-bottom: 0.5rem;
+      color: white;
+    }
+
+    .tagline {
+      font-size: 1.3rem;
+      color: var(--gray);
+      margin-bottom: 2rem;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 1.8rem;
+      margin: 2rem 0 3rem;
+    }
+
+    .social-links a {
+      color: var(--text);
+      font-size: 1.5rem;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .social-links a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      text-align: center;
+    }
+
+    .section {
+      margin: 3rem 0;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 1.2rem;
+      color: var(--accent);
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #000;
+      padding: 0.8rem 1.8rem;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 1rem;
+      transition: all 0.3s;
+    }
+
+    .btn:hover {
+      background: #00b0d4;
+      transform: translateY(-2px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 0;
+      color: var(--gray);
+      font-size: 0.9rem;
+      border-top: 1px solid #222;
+      margin-top: auto;
+    }
+
+    @media (max-width: 500px) {
+      h1 { font-size: 2.6rem; }
+      .tagline { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>anchorite</h1>
+      <div class="tagline">东京 / 思考中 / 写代码 / 偶尔发呆</div>
+
+      <div class="social-links">
+        <a href="https://x.com/smithacrt" target="_blank" rel="noopener">𝕏</a>
+        <a href="https://github.com/你的GitHub用户名" target="_blank" rel="noopener">GitHub</a>
+        <!-- 如果有其他链接可以继续加 -->
+        <!-- <a href="https://weibo.com/xxx" target="_blank">微博</a> -->
+      </div>
+    </header>
+
+    <main>
+      <div class="section">
+        <h2>关于我</h2>
+        <p>
+          目前住在东京。<br>
+          喜欢简洁的代码、干净的界面、深夜的便利店和下雨天的电车窗。<br>
+          偶尔写点东西，更多时候在思考接下来要做什么。
+        </p>
+      </div>
+
+      <div class="section">
+        <h2>现在正在做的事</h2>
+        <ul style="list-style: none; text-align: left; max-width: 480px; margin: 1.5rem auto;">
+          <li>• 学习某种新的前端工具 / 框架（2026年版）</li>
+          <li>• 把脑子里的碎片想法写下来</li>
+          <li>• 尝试早睡（失败率≈92%）</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <a href="mailto:你的邮箱@example.com" class="btn">联系我 →</a>
+      </div>
+    </main>
+
+  </div>
+
+  <footer>
+    © 2026 anchorite • Hosted on GitHub Pages
+  </footer>
+
+</body>
+</html>
